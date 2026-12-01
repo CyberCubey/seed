@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "title": "Volkswagen",
+    "logo": "volkswagen.png"
+  },
+  {
+    "id": 2,
+    "title": "Toyota",
+    "logo": "toyota.png"
+  },
+  {
+    "id": 3,
+    "title": "Renault",
+    "logo": "renault.png"
+  },
+  {
+    "id": 4,
+    "title": "Kia",
+    "logo": "kia.png"
+  },
+  {
+    "id": 5,
+    "title": "BMW",
+    "logo": "bmw.png"
+
+  }
+
+]

@@ -1,0 +1,43 @@
+[
+  {
+    "model": "Golf",
+    "brandId": 1
+  },
+  {
+    "model": "Corolla",
+    "brandId": 2
+  },
+  {
+    "model": "Yaris",
+    "brandId": 2
+  },
+  {
+    "model": "Megane",
+    "brandId": 3
+  },
+  {
+    "model": "Captur",
+    "brandId": 3
+  },
+  {
+    "model": "Ceed",
+    "brandId": 4
+  },
+  {
+    "model": "Sportage",
+    "brandId": 4
+  },
+  {
+    "model": "1 Series",
+    "brandId": 5
+  },
+  {
+    "model": "3 Series",
+    "brandId": 5
+  },
+  {
+    "model": "ID.4",
+    "brandId": 1
+
+  }
+]

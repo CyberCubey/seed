@@ -1,0 +1,51 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+
+enum Role {
+  ADMIN
+  USER
+
+}
+
+
+model User {
+  id Int @id @default(autoincrement())
+  firstname String
+  lastname String
+  email String @unique
+  password String
+  role Role @default(USER)
+
+  refreshToken String?
+  zipcode Int
+  birthday DateTime @default(now())
+  isActive Boolean @default(false)
+  createdAt DateTime @default(now())
+
+  @@map("users")
+}
+
+model Brand {
+  id Int @id @default(autoincrement())
+  title String @unique
+  logo String
+  cars Car[]
+
+}
+
+model Car {
+  id Int @id @default(autoincrement())
+  model String
+  brandId Int
+  brand Brand @relation(fields: [brandId], references: [id])
+}
+
+
+
